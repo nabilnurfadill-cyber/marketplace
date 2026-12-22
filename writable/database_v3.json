@@ -1,0 +1,1239 @@
+{
+    "users": {
+        "1": {
+            "id": 1,
+            "name": "Nabil",
+            "email": "nabil@gmail.com",
+            "role": "admin",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "2": {
+            "id": 2,
+            "name": "Bani",
+            "email": "bani@gmail.com",
+            "role": "pembeli",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0,
+            "seen": 1797929928
+        },
+        "3": {
+            "id": 3,
+            "name": "Dodi",
+            "email": "dodi@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "4": {
+            "id": 4,
+            "name": "Sari",
+            "email": "sari@gmail.com",
+            "role": "kurir",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "5": {
+            "id": 5,
+            "name": "Dapur Ayu",
+            "email": "ayu@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "6": {
+            "id": 6,
+            "name": "Warung Bima",
+            "email": "bima@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "7": {
+            "id": 7,
+            "name": "Kedai Citra",
+            "email": "citra@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "8": {
+            "id": 8,
+            "name": "Toko Dimas",
+            "email": "dimas@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "9": {
+            "id": 9,
+            "name": "Rasa Eka",
+            "email": "eka@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "10": {
+            "id": 10,
+            "name": "Kopi Fajar",
+            "email": "fajar@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "11": {
+            "id": 11,
+            "name": "Sajian Gita",
+            "email": "gita@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "12": {
+            "id": 12,
+            "name": "Gerai Hadi",
+            "email": "hadi@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "13": {
+            "id": 13,
+            "name": "Pojok Intan",
+            "email": "intan@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "14": {
+            "id": 14,
+            "name": "Lapak Joko",
+            "email": "joko@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "15": {
+            "id": 15,
+            "name": "Resto Kirana",
+            "email": "kirana@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "16": {
+            "id": 16,
+            "name": "Depot Lukman",
+            "email": "lukman@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "17": {
+            "id": 17,
+            "name": "Kios Maya",
+            "email": "maya@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "18": {
+            "id": 18,
+            "name": "Dapoer Nanda",
+            "email": "nanda@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "19": {
+            "id": 19,
+            "name": "Teras Oki",
+            "email": "oki@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "20": {
+            "id": 20,
+            "name": "Saung Putri",
+            "email": "putri@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "21": {
+            "id": 21,
+            "name": "Bengkel Rasa Qori",
+            "email": "qori@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "22": {
+            "id": 22,
+            "name": "Toko Rani",
+            "email": "rani@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "23": {
+            "id": 23,
+            "name": "Kedai Surya",
+            "email": "surya@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "24": {
+            "id": 24,
+            "name": "Galeri Tari",
+            "email": "tari@gmail.com",
+            "role": "penjual",
+            "password": "$2y$12$ehiK\/dqTjU9W9QnlyykFXOCeU.jMLhYlMYd.sNsOcIZPYMcNa0oA2",
+            "pin": "$2y$12$m3HafnKB\/aMiyKbmKYn5Pet8ln8oyDFrLl4E.xX3rRYriT3Qn3ks2",
+            "saldo": 0
+        },
+        "25": {
+            "id": 25,
+            "name": "Agus",
+            "email": "driver01@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Motor",
+            "plat": "B 3101 ND",
+            "seen": 1797929930
+        },
+        "26": {
+            "id": 26,
+            "name": "Bayu",
+            "email": "driver02@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Motor",
+            "plat": "B 3138 ND"
+        },
+        "27": {
+            "id": 27,
+            "name": "Cahyo",
+            "email": "driver03@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Motor",
+            "plat": "B 3175 ND"
+        },
+        "28": {
+            "id": 28,
+            "name": "Deni",
+            "email": "driver04@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Motor",
+            "plat": "B 3212 ND"
+        },
+        "29": {
+            "id": 29,
+            "name": "Eko",
+            "email": "driver05@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Motor",
+            "plat": "B 3249 ND"
+        },
+        "30": {
+            "id": 30,
+            "name": "Fajar",
+            "email": "driver06@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Motor",
+            "plat": "B 3286 ND"
+        },
+        "31": {
+            "id": 31,
+            "name": "Galih",
+            "email": "driver07@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Motor",
+            "plat": "B 3323 ND"
+        },
+        "32": {
+            "id": 32,
+            "name": "Hendra",
+            "email": "driver08@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Motor",
+            "plat": "B 3360 ND"
+        },
+        "33": {
+            "id": 33,
+            "name": "Irfan",
+            "email": "driver09@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Motor",
+            "plat": "B 3397 ND"
+        },
+        "34": {
+            "id": 34,
+            "name": "Joni",
+            "email": "driver10@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Motor",
+            "plat": "B 3434 ND"
+        },
+        "35": {
+            "id": 35,
+            "name": "Kurnia",
+            "email": "driver11@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Mobil",
+            "plat": "B 3471 ND"
+        },
+        "36": {
+            "id": 36,
+            "name": "Lutfi",
+            "email": "driver12@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Mobil",
+            "plat": "B 3508 ND"
+        },
+        "37": {
+            "id": 37,
+            "name": "Mamat",
+            "email": "driver13@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Mobil",
+            "plat": "B 3545 ND"
+        },
+        "38": {
+            "id": 38,
+            "name": "Nanang",
+            "email": "driver14@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Mobil",
+            "plat": "B 3582 ND"
+        },
+        "39": {
+            "id": 39,
+            "name": "Opik",
+            "email": "driver15@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Mobil",
+            "plat": "B 3619 ND"
+        },
+        "40": {
+            "id": 40,
+            "name": "Putra",
+            "email": "driver16@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Mobil",
+            "plat": "B 3656 ND"
+        },
+        "41": {
+            "id": 41,
+            "name": "Rizki",
+            "email": "driver17@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Mobil",
+            "plat": "B 3693 ND"
+        },
+        "42": {
+            "id": 42,
+            "name": "Slamet",
+            "email": "driver18@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Mobil",
+            "plat": "B 3730 ND"
+        },
+        "43": {
+            "id": 43,
+            "name": "Tono",
+            "email": "driver19@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Mobil",
+            "plat": "B 3767 ND"
+        },
+        "44": {
+            "id": 44,
+            "name": "Wawan",
+            "email": "driver20@gmail.com",
+            "role": "driver",
+            "password": "$2y$12$JBJZzzi4z6Kwo3Sb75fP4eJSIzXCefioOTIwV9i\/A\/eDs7ukE5I1C",
+            "pin": "$2y$12$b6WOKjaWj9kZxqB8JGqR7e\/\/ammx8T68COD\/8KLSj7MJT3enbtsS.",
+            "saldo": 0,
+            "armada": "Mobil",
+            "plat": "B 3804 ND"
+        }
+    },
+    "products": {
+        "1": {
+            "id": 1,
+            "seller": 5,
+            "cat": "Makanan",
+            "name": "Nasi Goreng",
+            "price": 12000,
+            "photo": ""
+        },
+        "2": {
+            "id": 2,
+            "seller": 6,
+            "cat": "Makanan",
+            "name": "Mie Goreng",
+            "price": 19000,
+            "photo": ""
+        },
+        "3": {
+            "id": 3,
+            "seller": 7,
+            "cat": "Makanan",
+            "name": "Ayam Geprek",
+            "price": 26000,
+            "photo": ""
+        },
+        "4": {
+            "id": 4,
+            "seller": 8,
+            "cat": "Makanan",
+            "name": "Sate Ayam",
+            "price": 13000,
+            "photo": ""
+        },
+        "5": {
+            "id": 5,
+            "seller": 9,
+            "cat": "Makanan",
+            "name": "Bakso",
+            "price": 20000,
+            "photo": ""
+        },
+        "6": {
+            "id": 6,
+            "seller": 10,
+            "cat": "Makanan",
+            "name": "Soto Ayam",
+            "price": 27000,
+            "photo": ""
+        },
+        "7": {
+            "id": 7,
+            "seller": 11,
+            "cat": "Makanan",
+            "name": "Rendang",
+            "price": 14000,
+            "photo": ""
+        },
+        "8": {
+            "id": 8,
+            "seller": 12,
+            "cat": "Makanan",
+            "name": "Gado-gado",
+            "price": 21000,
+            "photo": ""
+        },
+        "9": {
+            "id": 9,
+            "seller": 13,
+            "cat": "Makanan",
+            "name": "Nasi Uduk",
+            "price": 28000,
+            "photo": ""
+        },
+        "10": {
+            "id": 10,
+            "seller": 14,
+            "cat": "Makanan",
+            "name": "Bubur Ayam",
+            "price": 15000,
+            "photo": ""
+        },
+        "11": {
+            "id": 11,
+            "seller": 15,
+            "cat": "Makanan",
+            "name": "Pempek",
+            "price": 22000,
+            "photo": ""
+        },
+        "12": {
+            "id": 12,
+            "seller": 16,
+            "cat": "Makanan",
+            "name": "Siomay",
+            "price": 29000,
+            "photo": ""
+        },
+        "13": {
+            "id": 13,
+            "seller": 17,
+            "cat": "Makanan",
+            "name": "Martabak",
+            "price": 16000,
+            "photo": ""
+        },
+        "14": {
+            "id": 14,
+            "seller": 18,
+            "cat": "Makanan",
+            "name": "Ketoprak",
+            "price": 23000,
+            "photo": ""
+        },
+        "15": {
+            "id": 15,
+            "seller": 19,
+            "cat": "Makanan",
+            "name": "Rawon",
+            "price": 30000,
+            "photo": ""
+        },
+        "16": {
+            "id": 16,
+            "seller": 20,
+            "cat": "Makanan",
+            "name": "Nasi Padang",
+            "price": 17000,
+            "photo": ""
+        },
+        "17": {
+            "id": 17,
+            "seller": 21,
+            "cat": "Makanan",
+            "name": "Ayam Bakar",
+            "price": 24000,
+            "photo": ""
+        },
+        "18": {
+            "id": 18,
+            "seller": 22,
+            "cat": "Makanan",
+            "name": "Ikan Bakar",
+            "price": 31000,
+            "photo": ""
+        },
+        "19": {
+            "id": 19,
+            "seller": 23,
+            "cat": "Makanan",
+            "name": "Capcay",
+            "price": 18000,
+            "photo": ""
+        },
+        "20": {
+            "id": 20,
+            "seller": 24,
+            "cat": "Makanan",
+            "name": "Kwetiau Goreng",
+            "price": 25000,
+            "photo": ""
+        },
+        "21": {
+            "id": 21,
+            "seller": 5,
+            "cat": "Makanan",
+            "name": "Burger",
+            "price": 12000,
+            "photo": ""
+        },
+        "22": {
+            "id": 22,
+            "seller": 6,
+            "cat": "Makanan",
+            "name": "Pizza",
+            "price": 19000,
+            "photo": ""
+        },
+        "23": {
+            "id": 23,
+            "seller": 7,
+            "cat": "Makanan",
+            "name": "Kentang Goreng",
+            "price": 26000,
+            "photo": ""
+        },
+        "24": {
+            "id": 24,
+            "seller": 8,
+            "cat": "Makanan",
+            "name": "Dimsum",
+            "price": 13000,
+            "photo": ""
+        },
+        "25": {
+            "id": 25,
+            "seller": 9,
+            "cat": "Makanan",
+            "name": "Ramen",
+            "price": 20000,
+            "photo": ""
+        },
+        "26": {
+            "id": 26,
+            "seller": 10,
+            "cat": "Makanan",
+            "name": "Sushi",
+            "price": 27000,
+            "photo": ""
+        },
+        "27": {
+            "id": 27,
+            "seller": 11,
+            "cat": "Makanan",
+            "name": "Spaghetti",
+            "price": 14000,
+            "photo": ""
+        },
+        "28": {
+            "id": 28,
+            "seller": 12,
+            "cat": "Makanan",
+            "name": "Roti Bakar",
+            "price": 21000,
+            "photo": ""
+        },
+        "29": {
+            "id": 29,
+            "seller": 13,
+            "cat": "Makanan",
+            "name": "Pisang Goreng",
+            "price": 28000,
+            "photo": ""
+        },
+        "30": {
+            "id": 30,
+            "seller": 14,
+            "cat": "Makanan",
+            "name": "Batagor",
+            "price": 15000,
+            "photo": ""
+        },
+        "31": {
+            "id": 31,
+            "seller": 15,
+            "cat": "Makanan",
+            "name": "Lontong Sayur",
+            "price": 22000,
+            "photo": ""
+        },
+        "32": {
+            "id": 32,
+            "seller": 5,
+            "cat": "Minuman",
+            "name": "Es Teh",
+            "price": 6000,
+            "photo": ""
+        },
+        "33": {
+            "id": 33,
+            "seller": 6,
+            "cat": "Minuman",
+            "name": "Es Jeruk",
+            "price": 13000,
+            "photo": ""
+        },
+        "34": {
+            "id": 34,
+            "seller": 7,
+            "cat": "Minuman",
+            "name": "Kopi Susu",
+            "price": 20000,
+            "photo": ""
+        },
+        "35": {
+            "id": 35,
+            "seller": 8,
+            "cat": "Minuman",
+            "name": "Cappuccino",
+            "price": 7000,
+            "photo": ""
+        },
+        "36": {
+            "id": 36,
+            "seller": 9,
+            "cat": "Minuman",
+            "name": "Americano",
+            "price": 14000,
+            "photo": ""
+        },
+        "37": {
+            "id": 37,
+            "seller": 10,
+            "cat": "Minuman",
+            "name": "Caffe Latte",
+            "price": 21000,
+            "photo": ""
+        },
+        "38": {
+            "id": 38,
+            "seller": 11,
+            "cat": "Minuman",
+            "name": "Matcha Latte",
+            "price": 8000,
+            "photo": ""
+        },
+        "39": {
+            "id": 39,
+            "seller": 12,
+            "cat": "Minuman",
+            "name": "Thai Tea",
+            "price": 15000,
+            "photo": ""
+        },
+        "40": {
+            "id": 40,
+            "seller": 13,
+            "cat": "Minuman",
+            "name": "Es Cendol",
+            "price": 22000,
+            "photo": ""
+        },
+        "41": {
+            "id": 41,
+            "seller": 14,
+            "cat": "Minuman",
+            "name": "Es Campur",
+            "price": 9000,
+            "photo": ""
+        },
+        "42": {
+            "id": 42,
+            "seller": 15,
+            "cat": "Minuman",
+            "name": "Es Doger",
+            "price": 16000,
+            "photo": ""
+        },
+        "43": {
+            "id": 43,
+            "seller": 16,
+            "cat": "Minuman",
+            "name": "Wedang Jahe",
+            "price": 23000,
+            "photo": ""
+        },
+        "44": {
+            "id": 44,
+            "seller": 17,
+            "cat": "Minuman",
+            "name": "Bajigur",
+            "price": 10000,
+            "photo": ""
+        },
+        "45": {
+            "id": 45,
+            "seller": 18,
+            "cat": "Minuman",
+            "name": "Jus Alpukat",
+            "price": 17000,
+            "photo": ""
+        },
+        "46": {
+            "id": 46,
+            "seller": 19,
+            "cat": "Minuman",
+            "name": "Jus Mangga",
+            "price": 24000,
+            "photo": ""
+        },
+        "47": {
+            "id": 47,
+            "seller": 20,
+            "cat": "Minuman",
+            "name": "Jus Jambu",
+            "price": 11000,
+            "photo": ""
+        },
+        "48": {
+            "id": 48,
+            "seller": 21,
+            "cat": "Minuman",
+            "name": "Jus Stroberi",
+            "price": 18000,
+            "photo": ""
+        },
+        "49": {
+            "id": 49,
+            "seller": 22,
+            "cat": "Minuman",
+            "name": "Jus Melon",
+            "price": 25000,
+            "photo": ""
+        },
+        "50": {
+            "id": 50,
+            "seller": 23,
+            "cat": "Minuman",
+            "name": "Jus Semangka",
+            "price": 12000,
+            "photo": ""
+        },
+        "51": {
+            "id": 51,
+            "seller": 24,
+            "cat": "Minuman",
+            "name": "Es Kelapa Muda",
+            "price": 19000,
+            "photo": ""
+        },
+        "52": {
+            "id": 52,
+            "seller": 5,
+            "cat": "Minuman",
+            "name": "Susu Cokelat",
+            "price": 6000,
+            "photo": ""
+        },
+        "53": {
+            "id": 53,
+            "seller": 6,
+            "cat": "Minuman",
+            "name": "Milkshake",
+            "price": 13000,
+            "photo": ""
+        },
+        "54": {
+            "id": 54,
+            "seller": 7,
+            "cat": "Minuman",
+            "name": "Boba Milk Tea",
+            "price": 20000,
+            "photo": ""
+        },
+        "55": {
+            "id": 55,
+            "seller": 8,
+            "cat": "Minuman",
+            "name": "Lemon Tea",
+            "price": 7000,
+            "photo": ""
+        },
+        "56": {
+            "id": 56,
+            "seller": 9,
+            "cat": "Minuman",
+            "name": "Teh Tarik",
+            "price": 14000,
+            "photo": ""
+        },
+        "57": {
+            "id": 57,
+            "seller": 10,
+            "cat": "Minuman",
+            "name": "Es Kopi Aren",
+            "price": 21000,
+            "photo": ""
+        },
+        "58": {
+            "id": 58,
+            "seller": 11,
+            "cat": "Minuman",
+            "name": "Air Mineral",
+            "price": 8000,
+            "photo": ""
+        },
+        "59": {
+            "id": 59,
+            "seller": 12,
+            "cat": "Minuman",
+            "name": "Yogurt",
+            "price": 15000,
+            "photo": ""
+        },
+        "60": {
+            "id": 60,
+            "seller": 13,
+            "cat": "Minuman",
+            "name": "Soda Gembira",
+            "price": 22000,
+            "photo": ""
+        },
+        "61": {
+            "id": 61,
+            "seller": 14,
+            "cat": "Minuman",
+            "name": "Espresso",
+            "price": 9000,
+            "photo": ""
+        },
+        "62": {
+            "id": 62,
+            "seller": 15,
+            "cat": "Minuman",
+            "name": "Hot Chocolate",
+            "price": 16000,
+            "photo": ""
+        },
+        "63": {
+            "id": 63,
+            "seller": 5,
+            "cat": "Barang",
+            "name": "Kaos",
+            "price": 25000,
+            "photo": ""
+        },
+        "64": {
+            "id": 64,
+            "seller": 6,
+            "cat": "Barang",
+            "name": "Kemeja",
+            "price": 210000,
+            "photo": ""
+        },
+        "65": {
+            "id": 65,
+            "seller": 7,
+            "cat": "Barang",
+            "name": "Hoodie",
+            "price": 195000,
+            "photo": ""
+        },
+        "66": {
+            "id": 66,
+            "seller": 8,
+            "cat": "Barang",
+            "name": "Jaket",
+            "price": 180000,
+            "photo": ""
+        },
+        "67": {
+            "id": 67,
+            "seller": 9,
+            "cat": "Barang",
+            "name": "Celana Jeans",
+            "price": 165000,
+            "photo": ""
+        },
+        "68": {
+            "id": 68,
+            "seller": 10,
+            "cat": "Barang",
+            "name": "Sepatu Sneakers",
+            "price": 150000,
+            "photo": ""
+        },
+        "69": {
+            "id": 69,
+            "seller": 11,
+            "cat": "Barang",
+            "name": "Sandal",
+            "price": 135000,
+            "photo": ""
+        },
+        "70": {
+            "id": 70,
+            "seller": 12,
+            "cat": "Barang",
+            "name": "Tas Ransel",
+            "price": 120000,
+            "photo": ""
+        },
+        "71": {
+            "id": 71,
+            "seller": 13,
+            "cat": "Barang",
+            "name": "Dompet",
+            "price": 105000,
+            "photo": ""
+        },
+        "72": {
+            "id": 72,
+            "seller": 14,
+            "cat": "Barang",
+            "name": "Topi",
+            "price": 90000,
+            "photo": ""
+        },
+        "73": {
+            "id": 73,
+            "seller": 15,
+            "cat": "Barang",
+            "name": "Jam Tangan",
+            "price": 75000,
+            "photo": ""
+        },
+        "74": {
+            "id": 74,
+            "seller": 16,
+            "cat": "Barang",
+            "name": "Kacamata",
+            "price": 60000,
+            "photo": ""
+        },
+        "75": {
+            "id": 75,
+            "seller": 17,
+            "cat": "Barang",
+            "name": "Earphone",
+            "price": 45000,
+            "photo": ""
+        },
+        "76": {
+            "id": 76,
+            "seller": 18,
+            "cat": "Barang",
+            "name": "Headphone",
+            "price": 30000,
+            "photo": ""
+        },
+        "77": {
+            "id": 77,
+            "seller": 19,
+            "cat": "Barang",
+            "name": "Speaker",
+            "price": 215000,
+            "photo": ""
+        },
+        "78": {
+            "id": 78,
+            "seller": 20,
+            "cat": "Barang",
+            "name": "Power Bank",
+            "price": 200000,
+            "photo": ""
+        },
+        "79": {
+            "id": 79,
+            "seller": 21,
+            "cat": "Barang",
+            "name": "Charger",
+            "price": 185000,
+            "photo": ""
+        },
+        "80": {
+            "id": 80,
+            "seller": 22,
+            "cat": "Barang",
+            "name": "Kabel USB",
+            "price": 170000,
+            "photo": ""
+        },
+        "81": {
+            "id": 81,
+            "seller": 23,
+            "cat": "Barang",
+            "name": "Mouse",
+            "price": 155000,
+            "photo": ""
+        },
+        "82": {
+            "id": 82,
+            "seller": 24,
+            "cat": "Barang",
+            "name": "Keyboard",
+            "price": 140000,
+            "photo": ""
+        },
+        "83": {
+            "id": 83,
+            "seller": 5,
+            "cat": "Barang",
+            "name": "Flashdisk",
+            "price": 125000,
+            "photo": ""
+        },
+        "84": {
+            "id": 84,
+            "seller": 6,
+            "cat": "Barang",
+            "name": "Lampu Meja",
+            "price": 110000,
+            "photo": ""
+        },
+        "85": {
+            "id": 85,
+            "seller": 7,
+            "cat": "Barang",
+            "name": "Botol Minum",
+            "price": 95000,
+            "photo": ""
+        },
+        "86": {
+            "id": 86,
+            "seller": 8,
+            "cat": "Barang",
+            "name": "Kotak Makan",
+            "price": 80000,
+            "photo": ""
+        },
+        "87": {
+            "id": 87,
+            "seller": 9,
+            "cat": "Barang",
+            "name": "Payung",
+            "price": 65000,
+            "photo": ""
+        },
+        "88": {
+            "id": 88,
+            "seller": 10,
+            "cat": "Barang",
+            "name": "Buku Tulis",
+            "price": 50000,
+            "photo": ""
+        },
+        "89": {
+            "id": 89,
+            "seller": 11,
+            "cat": "Barang",
+            "name": "Pulpen",
+            "price": 35000,
+            "photo": ""
+        },
+        "90": {
+            "id": 90,
+            "seller": 12,
+            "cat": "Barang",
+            "name": "Boneka",
+            "price": 220000,
+            "photo": ""
+        },
+        "91": {
+            "id": 91,
+            "seller": 13,
+            "cat": "Barang",
+            "name": "Bantal",
+            "price": 205000,
+            "photo": ""
+        },
+        "92": {
+            "id": 92,
+            "seller": 14,
+            "cat": "Barang",
+            "name": "Helm",
+            "price": 190000,
+            "photo": ""
+        },
+        "93": {
+            "id": 93,
+            "seller": 15,
+            "cat": "Barang",
+            "name": "Sarung",
+            "price": 175000,
+            "photo": ""
+        }
+    },
+    "orders": {
+        "1": {
+            "id": 1,
+            "buyer": 2,
+            "seller": 3,
+            "ride": "Motor XL",
+            "items": [
+                {
+                    "name": "Motor XL: Universitas Indonesia Salemba ke Universitas Atma Jaya",
+                    "qty": 1,
+                    "price": 16000
+                }
+            ],
+            "total": 16000,
+            "pay": "qris",
+            "status": "Diantar",
+            "at": "22 Dec 2026 15:55",
+            "driver": 25
+        }
+    },
+    "armada": true,
+    "log": [
+        {
+            "at": "22 Dec 2026 15:55:24",
+            "email": "bani@gmail.com",
+            "hasil": "Berhasil",
+            "ip": "::1",
+            "ua": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36"
+        },
+        {
+            "at": "22 Dec 2026 15:55:30",
+            "email": "bani@gmail.com",
+            "hasil": "Berhasil",
+            "ip": "::1",
+            "ua": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36"
+        },
+        {
+            "at": "22 Dec 2026 15:56:02",
+            "email": "driver01@gmail.com",
+            "hasil": "Berhasil",
+            "ip": "::1",
+            "ua": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36"
+        }
+    ],
+    "notif": [
+        {
+            "id": 1797929765.61035,
+            "to": 2,
+            "text": "Driver Agus mengambil pesanan #1"
+        }
+    ]
+}

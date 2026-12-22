@@ -1,0 +1,34 @@
+<?php
+/** @var \CodeIgniter\Router\RouteCollection $routes */
+$routes->get('/', 'Shop::index');
+$routes->match(['GET', 'POST'], 'login', 'Shop::login');
+$routes->match(['GET', 'POST'], 'register', 'Shop::register');
+$routes->post('logout', 'Shop::logout');
+$routes->post('cart/(:num)', 'Shop::add/$1');
+$routes->match(['GET', 'POST'], 'checkout', 'Shop::checkout');
+$routes->match(['GET', 'POST'], 'ojek', 'Shop::ojek');
+$routes->match(['GET', 'POST'], 'topup', 'Shop::topup');
+$routes->match(['GET', 'POST'], 'bayar/(:alpha)', 'Shop::bayar/$1');
+$routes->match(['GET', 'POST'], 'game', 'Shop::game');
+$routes->post('order/(:num)/(:alpha)', 'Shop::aksi/$1/$2');
+$routes->match(['GET', 'POST'], 'chat/(:num)', 'Shop::chat/$1');
+$routes->get('menu', 'Shop::menu');
+$routes->get('voucher', 'Shop::voucher');
+$routes->match(['GET', 'POST'], 'lapor', 'Shop::lapor');
+$routes->match(['GET', 'POST'], 'call/(:num)', 'Shop::call/$1');
+$routes->get('main/(:alpha)', 'Shop::main/$1');
+foreach (['tiket', 'donasi', 'promo', 'profil'] as $r) $routes->match(['GET', 'POST'], $r, "Shop::$r");
+$routes->get('riwayat', 'Shop::riwayat');
+$routes->get('notif', 'Shop::notif');
+$routes->get('admin', 'Shop::admin');
+$routes->post('admin/(:alpha)', 'Shop::adminAksi/$1');
+$routes->get('pesanan', 'Shop::orders');
+$routes->post('pesanan/(:num)/(:alpha)', 'Shop::decide/$1/$2');
+$routes->match(['GET', 'POST'], 'toko', 'Shop::store');
+$routes->post('toko/hapus/(:num)', 'Shop::delete/$1');
+$routes->match(['GET', 'POST'], 'alat', 'Shop::alat');
+$routes->post('batal/(:num)', 'Shop::batal/$1');
+$routes->post('ulang/(:num)', 'Shop::ulang/$1');
+$routes->get('csv', 'Shop::csv');
+$routes->post('peran/(:alpha)', 'Shop::peran/$1');
+$routes->get('panggilan', 'Shop::panggilan');
